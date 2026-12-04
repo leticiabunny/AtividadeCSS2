@@ -1,0 +1,17 @@
+/* 1 - h1 centralizado, azul, sublinhado */
+h1 {
+    text-align: center;
+    color: blue;
+    text-decoration: underline;
+}
+
+/* 2 - p justificado, line-height 1.8 */
+p {
+    text-align: justify;
+    line-height: 1.8;
+}
+
+/* 3 - .destaque com letter-spacing 3px */
+.destaque {
+    letter-spacing: 3px;
+}

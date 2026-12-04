@@ -1,0 +1,24 @@
+/* 1 - h1 com fonte Verdana, tamanho 32px, negrito */
+h1 {
+    font-family: Verdana, sans-serif;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+/* 2 - p com fonte Arial, tamanho 16px, normal */
+p {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: normal;
+}
+
+/* 3 - .destaque com fonte Georgia, itálico */
+.destaque {
+    font-family: Georgia, serif;
+    font-style: italic;
+}
+
+/* 4 - p com negrito (opcional) */
+.negrito {
+    font-weight: bold;
+}

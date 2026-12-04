@@ -1,0 +1,40 @@
+/* body: fonte Arial, tamanho 16px, line-height 1.5 */
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* h1: Verdana, 32px, centralizado, negrito, azul */
+h1 {
+    font-family: Verdana, sans-serif;
+    font-size: 32px;
+    text-align: center;
+    font-weight: bold;
+    color: blue;
+}
+
+/* p: justificado, line-height 1.8 */
+p {
+    text-align: justify;
+    line-height: 1.8;
+}
+
+/* .destaque: itálico, negrito, vermelho */
+.destaque {
+    font-style: italic;
+    font-weight: bold;
+    color: red;
+}
+
+/* a: sem sublinhado, azul */
+a {
+    text-decoration: none;
+    color: blue;
+}
+
+/* #rodape: centralizado, cinza */
+#rodape {
+    text-align: center;
+    color: gray;
+}
